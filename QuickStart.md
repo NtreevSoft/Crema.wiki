@@ -27,7 +27,7 @@
   * 기본 계정과 암호는 admin / admin
 * 생성한 접속 정보 선택후 "접속" 클릭
 
-![connection](./Images/QuickStart/login.gif)
+![login](./Images/QuickStart/login.gif)
 
 또는 명령줄에서 실행해서 바로 접속 가능
 
