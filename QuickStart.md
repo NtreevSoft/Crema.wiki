@@ -71,6 +71,12 @@
 ![code-gen](./Images/QuickStart/code-gen.gif)
 
 ## 응용 프로그램에서의 사용(Visual Studio Code)
+### 필요사항
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [.NET Core](https://www.microsoft.com/net/learn/get-started/windows)
+
+YouTube 영상
+
 [![using-code](https://img.youtube.com/vi/v9-2SLpP3m0/0.jpg)](https://youtu.be/v9-2SLpP3m0) 
 
 ### 시작 경로
