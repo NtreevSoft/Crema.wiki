@@ -80,7 +80,7 @@
 ### output-path로 이동
     cd output-path
 ### output-path에 새 프로젝트 생성
-    dotnet new output-path
+    dotnet new console
 ### Visual Studio Code에서 폴더 열기
     code .
 ### Program.cs 파일을 아래와 같이 입력
