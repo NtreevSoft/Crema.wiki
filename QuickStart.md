@@ -71,7 +71,7 @@
 ![code-gen](./Images/QuickStart/code-gen.gif)
 
 ## 응용 프로그램에서의 사용(Visual Studio Code)
-[![using-code](https://img.youtube.com/vi/P5qZMkocJR0/0.jpg)](https://youtu.be/P5qZMkocJR0) 
+[![using-code](https://img.youtube.com/vi/v9-2SLpP3m0/0.jpg)](https://youtu.be/v9-2SLpP3m0) 
 
 ### 시작 경로
     C:\Crema>
@@ -95,20 +95,18 @@
                 var dataSet = new Ntreev.Crema.Code.CremaDataSet("crema.dat", false);
                 Console.WriteLine(dataSet.Name);
                 Console.WriteLine(dataSet.Revision);
-                foreach(var item in dataSet.Table1.Rows)
+                foreach (var item in dataSet.Table1.Rows)
                 {
-                    Console.WriteLine($"key: {item.Key}, value: {item.Value}");
+                    Console.WriteLine($"key: {item.Key}, value: {item.Value}, Comment: {item.Comment}");
                 }
             }
         }
     }
+
 ### Ctrl+Shift+B 를 눌러 **.NET Core** 빌드 작업 추가
 ![add-tasks](./Images/QuickStart/add-tasks.gif)
 
-### F5 를 눌러 **.NET Core** 실행 작업 추가
-![add-launch](./Images/QuickStart/add-launch.gif)
-
-### 다시 F5 를 눌러 빌드후 코드 실행
+### F5 를 눌러 **.NET Core** 실행 작업 추가후 다시 F5 를 눌러 빌드후 코드 실행
 ![run-code](./Images/QuickStart/run-code.gif)
 
 
