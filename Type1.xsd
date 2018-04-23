@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:t="http://schemas.ntreev.com/crema/types/Type1" xmlns="http://schemas.ntreev.com/crema/types/Type1" elementFormDefault="qualified" targetNamespace="http://schemas.ntreev.com/crema/types/Type1" version="3.6" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Type1">
+    <xs:annotation>
+      <xs:appinfo>
+        <TypeInfo Creator="admin" />
+        <TypeInfo CreatedDateTime="2018-04-19T02:58:28.6653001Z" />
+        <TypeInfo Modifier="admin" />
+        <TypeInfo ModifiedDateTime="2018-04-19T02:58:32.7164564Z" />
+        <TypeInfo ID="53cb4584-0f2c-4204-a30a-2ec3173e9c41" />
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Member1">
+        <xs:annotation>
+          <xs:appinfo>
+            <TypeInfo Creator="admin" />
+            <TypeInfo CreatedDateTime="2018-04-19T02:58:30.9429989Z" />
+            <TypeInfo Modifier="admin" />
+            <TypeInfo ModifiedDateTime="2018-04-19T02:58:30.9429989Z" />
+            <TypeInfo ID="736b9d1a-9f3c-4c17-b07c-f387efaeac3f" />
+            <TypeInfo Enable="true" />
+          </xs:appinfo>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Member2">
+        <xs:annotation>
+          <xs:appinfo>
+            <TypeInfo Value="1" />
+            <TypeInfo Creator="admin" />
+            <TypeInfo CreatedDateTime="2018-04-19T02:58:31.710315Z" />
+            <TypeInfo Modifier="admin" />
+            <TypeInfo ModifiedDateTime="2018-04-19T02:58:31.710315Z" />
+            <TypeInfo ID="3ce2d490-be4f-42e6-8b24-db0a446bfe13" />
+            <TypeInfo Enable="true" />
+          </xs:appinfo>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Member3">
+        <xs:annotation>
+          <xs:appinfo>
+            <TypeInfo Value="2" />
+            <TypeInfo Creator="admin" />
+            <TypeInfo CreatedDateTime="2018-04-19T02:58:32.1742916Z" />
+            <TypeInfo Modifier="admin" />
+            <TypeInfo ModifiedDateTime="2018-04-19T02:58:32.1742916Z" />
+            <TypeInfo ID="bcfe6ca1-8659-46f5-af11-a2c4ac8be781" />
+            <TypeInfo Enable="true" />
+          </xs:appinfo>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Member4">
+        <xs:annotation>
+          <xs:appinfo>
+            <TypeInfo Value="3" />
+            <TypeInfo Creator="admin" />
+            <TypeInfo CreatedDateTime="2018-04-19T02:58:32.7164564Z" />
+            <TypeInfo Modifier="admin" />
+            <TypeInfo ModifiedDateTime="2018-04-19T02:58:32.7164564Z" />
+            <TypeInfo ID="44c90954-49b6-4ab8-9c0d-26f01eb6e136" />
+            <TypeInfo Enable="true" />
+          </xs:appinfo>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+</xs:schema>
