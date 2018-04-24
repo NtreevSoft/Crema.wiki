@@ -7,9 +7,6 @@
         * branches
             * database1
             * ...
-        * tags
-            * database2
-            * ...
         * users.xml
     * working
         * database
@@ -27,9 +24,9 @@ crema 폴더는 데이터를 저장하는 곳입니다. svn checkout된 svn의 �
 ### trunk
 crema 폴더내에 있는 trunk 폴더는 default 데이터 베이스를 나타냅니다. 크레마 저장소 생성시 기본적으로 생성되며 이름 변경 및 삭제를 할 수 없습니다.
 
-### tags, branches
-crema 폴더내에 있는 tags 폴더와 branches 폴더는 여러 데이터 베이스가 들어있는 폴더입니다. tags 폴더와 branches 폴더 내에 있는 하위 폴더들은 각각 데이터 베이스를 나타내며 각 폴더의 이름은 데이터 베이스의 이름을 나타냅니다.
-default 데이터 베이스와는 다르게 언제든지 삭제 및 이름 변경이 가능합니다.
+### branches
+crema 폴더내에 있는 branches 폴더는 여러 데이터 베이스가 들어있는 폴더입니다. branches 폴더 내에 있는 하위 폴더들은 각각 데이터 베이스를 나타내며 각 폴더의 이름은 데이터 베이스의 이름을 나타냅니다.
+데이터 베이스는 branches 폴더내에 생성되며 이름 변경 및 삭제가 가능합니다.
 
 ### users.xml
 사용자 정보가 저장되어 있는 xml 형태의 파일입니다.
