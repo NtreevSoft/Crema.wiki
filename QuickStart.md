@@ -1,4 +1,4 @@
-## 준비
+# 준비
 * https://github.com/NtreevSoft/Crema/releases 에서 최신 CremaBinaries.zip 다운로드
 * C:\>에 Crema 폴더 생성
     * 예시를 위해 작업 기본 경로를 C:\Crema> 으로 지정하겠습니다.
@@ -11,16 +11,16 @@
    * etc ...
 * C:\Crema> 경로에 repo 폴더를 생성
 
-## 서버 저장소 생성
+# 서버 저장소 생성
     bin\cremaserver\cremaserver.exe init repo --force
 
 ![init-repo](./Images/QuickStart/init-repo.gif)
 
-## 서버 구동
+# 서버 구동
     bin\cremaserver\cremaserver.exe run repo default
 ![run-repo](./Images/QuickStart/run-repo.gif)
 
-## 클라이언트 실행 및 접속
+# 클라이언트 실행 및 접속
 * C:\Crema\bin\crema\crema.exe 을(를) 실행
 * 가운데 "접속 정보 추가"를 클릭
 * 접속 정보를 입력후 "생성" 클릭
@@ -35,7 +35,7 @@
 ![connect_crema](./Images/QuickStart/connect_crema.png)
 
 
-## 타입 생성
+# 타입 생성
 * 상단에 **타입** 탭 클릭
 * 타입 탐색기에서 특정 폴더를 선택후 마우스 우클릭
 * 팝업 메뉴에서 **새 타입** 클릭
@@ -43,7 +43,7 @@
 
 ![new-type](./Images/QuickStart/new-type.gif)
 
-## 테이블 생성
+# 테이블 생성
 * 상단에 **테이블** 탭 클릭
 * 테이블 탐색기에서 특정 폴더를 선택후 마우스 우클릭
 * 팝업 메뉴에서 **새 테이블** 클릭
@@ -51,7 +51,7 @@
 
 ![new-table](./Images/QuickStart/new-table.gif)
 
-## 테이블 데이터 입력
+# 테이블 데이터 입력
 * 테이블 탐색기에서 편집할 테이블 선택후 마우스 우클릭
 * 팝업 메뉴에서 **내용 편집** 클릭
 * 가운데 문서 편집기에서 데이터를 입력
@@ -59,19 +59,19 @@
 
 ![edit-table](./Images/QuickStart/edit-table.gif)
 
-## 코드 및 바이너리 데이터 생성
-### C:\Crema> 경로에서 아래와 같이 입력
-#### c#
+# 코드 및 바이너리 데이터 생성
+## C:\Crema> 경로에서 아래와 같이 입력
+### c#
     bin\cremadev\cremadev.exe get localhost output-path
-#### typescript
+### typescript
     bin\cremadev\cremadev.exe get localhost output-path --lang ts
-#### c++
+### c++
     bin\cremadev\cremadev.exe get localhost output-path --lang cpp
 
 ![code-gen](./Images/QuickStart/code-gen.gif)
 
-## 응용 프로그램에서의 사용(Visual Studio Code)
-### 필요사항
+# 응용 프로그램에서의 사용(Visual Studio Code)
+## 필요사항
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [.NET Core](https://www.microsoft.com/net/learn/get-started/windows)
 
@@ -79,17 +79,17 @@ YouTube 영상
 
 [![using-code](https://img.youtube.com/vi/v9-2SLpP3m0/0.jpg)](https://youtu.be/v9-2SLpP3m0) 
 
-### 시작 경로
+## 시작 경로
     C:\Crema>
-### 코드와 바이너리데이터 생성
+## 코드와 바이너리데이터 생성
     bin\cremadev\cremadev.exe get localhost output-path
-### output-path로 이동
+## output-path로 이동
     cd output-path
-### output-path에 새 프로젝트 생성
+## output-path에 새 프로젝트 생성
     dotnet new console
-### Visual Studio Code에서 폴더 열기
+## Visual Studio Code에서 폴더 열기
     code .
-### Program.cs 파일을 아래와 같이 입력
+## Program.cs 파일을 아래와 같이 입력
     using System;
 
     namespace output_path
@@ -109,10 +109,10 @@ YouTube 영상
         }
     }
 
-### Ctrl+Shift+B 를 눌러 **.NET Core** 빌드 작업 추가
+## Ctrl+Shift+B 를 눌러 **.NET Core** 빌드 작업 추가
 ![add-tasks](./Images/QuickStart/add-tasks.gif)
 
-### F5 를 눌러 **.NET Core** 실행 작업 추가후 다시 F5 를 눌러 빌드후 코드 실행
+## F5 를 눌러 **.NET Core** 실행 작업 추가후 다시 F5 를 눌러 빌드후 코드 실행
 ![run-code](./Images/QuickStart/run-code.gif)
 
 

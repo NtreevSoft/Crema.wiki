@@ -28,8 +28,6 @@
 
 만약 types 폴더내에 MyType 폴더가 있고 MyType 폴더에 type1.xsd 이 존재한다면 네임스페이는 http://schemas.ntreev.com/crema/types/types/MyType/type1 이 됩니다.
 
-[Type1.xsd](Type1.xsd)
-
 ## tables
 데이터 베이스내에 테이블 형태와 내용이 저장되는 곳입니다. 기본 구조는 types와 동일하며 테이블은 한개의 xsd파일과 한개의 xml 형태로 저장됩니다. 위에서도 언급했다시피 상속받은 테이블일 경우 xsd가 존재하지 않습니다. xml 파일내에 xsi:schemaLocation 특성으로 xsd 의 위치를 확인할 수 있습니다.
 
