@@ -64,7 +64,7 @@ UI 기반 크레마 클라이언트 프로그램
     crema.exe --address crema://userID:password@address:port/dataBaseName
 
 ## cremaconsole
-콘솔 기반 크레마 클라이언트 프로그램입니다. REPL 기반으로 크레마 서버에 접속할 수 있으며 자동화 작업을 수행할 수 있도록 자바스크립트를 실행할 수 있습니다.
+콘솔 기반 크레마 클라이언트 프로그램입니다. 크레마 서버 접속후 REPL 환경을 제공하여 각종 크레마 관련 명령을 수행할 수 있으며, 자바스크립트를 실행하여 자동화 작업을 수행할 수도 있습니다.
 
 REPL
 

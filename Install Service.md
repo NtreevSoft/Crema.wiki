@@ -42,5 +42,3 @@
 크레마 서버에서도 서비스를 삭제할 수 있도록 명령어를 제공합니다.
 
     cremaserver.exe service uninstall <repo-path>
-
-서비스기 만들기와는 반대로 uninstall을 사용해서 삭제할 수 있습니다.
