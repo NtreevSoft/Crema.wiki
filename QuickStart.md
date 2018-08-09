@@ -1,6 +1,11 @@
 # 준비
 * https://github.com/NtreevSoft/Crema/releases 에서 최신 crema-3.x.xxxxx.xxx.zip 다운로드
 * **크레마 서버를 사용하기 위해 [svn](https://tortoisesvn.net/) 설치**
+  
+    ![svn-stup](./Images/QuickStart/svn-setup.png)
+
+    명령 프롬프트에서 svn 명령 실행이 가능해야함.
+
 * C:\>에 Crema 폴더 생성
     * 예시를 위해 작업 기본 경로를 C:\Crema> 으로 지정하겠습니다.
 * C:\Crema> 경로에 다운로드 받은 압축 파일을 해제

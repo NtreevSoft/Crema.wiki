@@ -4,7 +4,7 @@ cremaconsole 같은 경우 프로그램 실행시 자바스크립트가 작성�
 
 자바스크립트 버전은 ECMA 5.1 이며 자세한 정보는 https://github.com/sebastienros/jint 에서 확인하시기 바랍니다.
 
-# API List
+# [API List](https://github.com/NtreevSoft/Crema/blob/master/code/typescript/crema.d.ts)
 사용할 수 있는 api list는 typescript declartion 형태로 확인할 수 있습니다.
 
     cremaconsole.exe run -l
@@ -107,7 +107,8 @@ IScriptMethod의 기본형인 [ScriptMethodBase](https://github.com/NtreevSoft/C
 
     [Export(typeof(IScriptMethod))]
 
-자바스크립트 실행시 매번 인스턴스를 생성할 필요가 없기 때문에 공유하지 않는 의미에 다음과 같은 특성도 정의해줍니다.
+자바스크립트의 독립적인 프로세스 실행을 하기 위해서 해당 클래스는 매번 생성되어야 합니다.
+따라서 클래스 인스턴스가 공유되지 않게 하기 위해 다음과 같은 특성도 정의해줍니다.
 
     [PartCreationPolicy(CreationPolicy.NonShared)]
 
